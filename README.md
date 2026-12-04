@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by Reserve Bank of Fiji — 6 rates. Updated 2026-12-03.</summary>
+<summary>Table as text: published 2026-12-04 by Reserve Bank of Fiji — 6 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| FJD | AUD | reference | 0.6505 |
+| FJD | AUD | reference | 0.6509 |
 | FJD | EUR | reference | 0.3987 |
-| FJD | GBP | reference | 0.332 |
-| FJD | JPY | reference | 69.5 |
-| FJD | NZD | reference | 0.7959 |
-| FJD | USD | reference | 0.4321 |
+| FJD | GBP | reference | 0.3325 |
+| FJD | JPY | reference | 69.33 |
+| FJD | NZD | reference | 0.7996 |
+| FJD | USD | reference | 0.4312 |
 
 </details>
 
